@@ -177,6 +177,7 @@ export function useSet(setId: string, myUserId: string) {
 
   useEffect(() => {
     generation.current++;
+    // oxlint-disable-next-line react/set-state-in-effect -- load only sets state after awaiting the fetch
     loaded.current = load();
     loadMembers();
 
